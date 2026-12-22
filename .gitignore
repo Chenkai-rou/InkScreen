@@ -1,0 +1,31 @@
+# Local experiments and previous builds
+/work/
+/outputs/
+/src/toolchain/
+**/build/
+*.app/
+*.pkg
+*.exe
+*.zip
+*.pdb
+*.dSYM/
+*.obj
+*.dll
+
+# Local screen captures and configuration
+ink-frame.*/
+ink-*.jpg
+*.sock
+.env
+.env.*
+.codex/
+auth.json
+config.toml
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+__pycache__/
